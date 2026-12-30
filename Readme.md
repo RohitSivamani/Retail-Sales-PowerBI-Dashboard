@@ -1,4 +1,5 @@
 # Retail Sales Executive Dashboard (Power BI)
+<img width="1101" height="621" alt="Dashboard_Preview" src="https://github.com/user-attachments/assets/74abe1fd-e764-4cc5-b2f3-fca221748c79" />
 
 An end-to-end Business Intelligence dashboard analyzing 2025 retail sales performance across products, customers, and regions. Built using **Power Query (M)**, **Star Schema Data Modeling**, and **DAX**.
 
